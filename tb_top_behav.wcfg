@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 ns"></ZoomStartTime>
+      <ZoomEndTime time="95.450001 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="183"></NameColumnWidth>
+      <ValueColumnWidth column_width="149"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="77" />
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_aresetn" type="logic">
+      <obj_property name="ElementShortName">s_axi_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s_axi_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_aresetn" type="logic">
+      <obj_property name="ElementShortName">s_axi4_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">s_axi_awaddr[6:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awaddr[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_awready" type="logic">
+      <obj_property name="ElementShortName">s_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_wdata" type="array">
+      <obj_property name="ElementShortName">s_axi_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">s_axi_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_wready" type="logic">
+      <obj_property name="ElementShortName">s_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_bresp" type="array">
+      <obj_property name="ElementShortName">s_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_bready" type="logic">
+      <obj_property name="ElementShortName">s_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_araddr" type="array">
+      <obj_property name="ElementShortName">s_axi_araddr[6:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_araddr[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_arvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_arvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_arready" type="logic">
+      <obj_property name="ElementShortName">s_axi_arready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_rdata" type="array">
+      <obj_property name="ElementShortName">s_axi_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_rresp" type="array">
+      <obj_property name="ElementShortName">s_axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_rready" type="logic">
+      <obj_property name="ElementShortName">s_axi_rready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awid" type="array">
+      <obj_property name="ElementShortName">s_axi4_awid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awaddr" type="array">
+      <obj_property name="ElementShortName">s_axi4_awaddr[23:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awaddr[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awlen" type="array">
+      <obj_property name="ElementShortName">s_axi4_awlen[7:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awlen[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awsize" type="array">
+      <obj_property name="ElementShortName">s_axi4_awsize[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awsize[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awburst" type="array">
+      <obj_property name="ElementShortName">s_axi4_awburst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awburst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awlock" type="logic">
+      <obj_property name="ElementShortName">s_axi4_awlock</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awlock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awcache" type="array">
+      <obj_property name="ElementShortName">s_axi4_awcache[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awcache[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awprot" type="array">
+      <obj_property name="ElementShortName">s_axi4_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi4_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_awready" type="logic">
+      <obj_property name="ElementShortName">s_axi4_awready</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_wdata" type="array">
+      <obj_property name="ElementShortName">s_axi4_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_wstrb" type="array">
+      <obj_property name="ElementShortName">s_axi4_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_wlast" type="logic">
+      <obj_property name="ElementShortName">s_axi4_wlast</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_wlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_wvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi4_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_wready" type="logic">
+      <obj_property name="ElementShortName">s_axi4_wready</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_bid" type="array">
+      <obj_property name="ElementShortName">s_axi4_bid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_bid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_bresp" type="array">
+      <obj_property name="ElementShortName">s_axi4_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_bvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi4_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_bready" type="logic">
+      <obj_property name="ElementShortName">s_axi4_bready</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arid" type="array">
+      <obj_property name="ElementShortName">s_axi4_arid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_araddr" type="array">
+      <obj_property name="ElementShortName">s_axi4_araddr[23:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_araddr[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arlen" type="array">
+      <obj_property name="ElementShortName">s_axi4_arlen[7:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arlen[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arsize" type="array">
+      <obj_property name="ElementShortName">s_axi4_arsize[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arsize[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arburst" type="array">
+      <obj_property name="ElementShortName">s_axi4_arburst[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arburst[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arlock" type="logic">
+      <obj_property name="ElementShortName">s_axi4_arlock</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arlock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arcache" type="array">
+      <obj_property name="ElementShortName">s_axi4_arcache[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arcache[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arprot" type="array">
+      <obj_property name="ElementShortName">s_axi4_arprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi4_arvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_arready" type="logic">
+      <obj_property name="ElementShortName">s_axi4_arready</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rid" type="array">
+      <obj_property name="ElementShortName">s_axi4_rid[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rid[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rdata" type="array">
+      <obj_property name="ElementShortName">s_axi4_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rresp" type="array">
+      <obj_property name="ElementShortName">s_axi4_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rlast" type="logic">
+      <obj_property name="ElementShortName">s_axi4_rlast</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi4_rvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_rready" type="logic">
+      <obj_property name="ElementShortName">s_axi4_rready</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi_aclk" type="logic">
+      <obj_property name="ElementShortName">s_axi_aclk</obj_property>
+      <obj_property name="ObjectShortName">s_axi_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/ext_spi_clk" type="logic">
+      <obj_property name="ElementShortName">ext_spi_clk</obj_property>
+      <obj_property name="ObjectShortName">ext_spi_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/s_axi4_aclk" type="logic">
+      <obj_property name="ElementShortName">s_axi4_aclk</obj_property>
+      <obj_property name="ObjectShortName">s_axi4_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io0_i" type="logic">
+      <obj_property name="ElementShortName">io0_i</obj_property>
+      <obj_property name="ObjectShortName">io0_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io0_o" type="logic">
+      <obj_property name="ElementShortName">io0_o</obj_property>
+      <obj_property name="ObjectShortName">io0_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io0_t" type="logic">
+      <obj_property name="ElementShortName">io0_t</obj_property>
+      <obj_property name="ObjectShortName">io0_t</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io1_i" type="logic">
+      <obj_property name="ElementShortName">io1_i</obj_property>
+      <obj_property name="ObjectShortName">io1_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io1_o" type="logic">
+      <obj_property name="ElementShortName">io1_o</obj_property>
+      <obj_property name="ObjectShortName">io1_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io1_t" type="logic">
+      <obj_property name="ElementShortName">io1_t</obj_property>
+      <obj_property name="ObjectShortName">io1_t</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io2_i" type="logic">
+      <obj_property name="ElementShortName">io2_i</obj_property>
+      <obj_property name="ObjectShortName">io2_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io2_o" type="logic">
+      <obj_property name="ElementShortName">io2_o</obj_property>
+      <obj_property name="ObjectShortName">io2_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io2_t" type="logic">
+      <obj_property name="ElementShortName">io2_t</obj_property>
+      <obj_property name="ObjectShortName">io2_t</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io3_i" type="logic">
+      <obj_property name="ElementShortName">io3_i</obj_property>
+      <obj_property name="ObjectShortName">io3_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io3_o" type="logic">
+      <obj_property name="ElementShortName">io3_o</obj_property>
+      <obj_property name="ObjectShortName">io3_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/io3_t" type="logic">
+      <obj_property name="ElementShortName">io3_t</obj_property>
+      <obj_property name="ObjectShortName">io3_t</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/ss_i" type="array">
+      <obj_property name="ElementShortName">ss_i[0:0]</obj_property>
+      <obj_property name="ObjectShortName">ss_i[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/ss_o" type="array">
+      <obj_property name="ElementShortName">ss_o[0:0]</obj_property>
+      <obj_property name="ObjectShortName">ss_o[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/ss_t" type="logic">
+      <obj_property name="ElementShortName">ss_t</obj_property>
+      <obj_property name="ObjectShortName">ss_t</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/cfgclk" type="logic">
+      <obj_property name="ElementShortName">cfgclk</obj_property>
+      <obj_property name="ObjectShortName">cfgclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/cfgmclk" type="logic">
+      <obj_property name="ElementShortName">cfgmclk</obj_property>
+      <obj_property name="ObjectShortName">cfgmclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/eos" type="logic">
+      <obj_property name="ElementShortName">eos</obj_property>
+      <obj_property name="ObjectShortName">eos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/preq" type="logic">
+      <obj_property name="ElementShortName">preq</obj_property>
+      <obj_property name="ObjectShortName">preq</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dut/flashCtrl/u_axi_quad_spi_0/ip2intc_irpt" type="logic">
+      <obj_property name="ElementShortName">ip2intc_irpt</obj_property>
+      <obj_property name="ObjectShortName">ip2intc_irpt</obj_property>
+   </wvobject>
+</wave_config>

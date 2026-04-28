@@ -1,0 +1,68 @@
+# Vivado Project Files
+*.jou
+*.log
+*.backup.*
+*.debug
+*.str
+
+# Simulation Files
+*.wdb
+*.protoinst
+*.pb
+xsim.dir/
+*.dir/
+
+# Synthesis and Implementation
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# Simulation Generated Files (keep .mem/.mif/.coe data files)
+*.sim/sim_1/behav/xsim/*.exe
+*.sim/sim_1/behav/xsim/*.bat
+*.sim/sim_1/behav/xsim/xsim.dir/
+*.sim/sim_1/behav/xsim/webtalk*
+*.sim/sim_1/behav/xsim/*.pb
+
+# Generated Binary Files
+*.exe
+*.obj
+*.o
+*.so
+*.dll
+*.dylib
+*.reloc
+*.dbg
+*.xdbg
+
+# Vivado Temporary Files
+.Xil/
+vivado*.backup.*
+*.tmp
+*.swp
+*~
+
+# IP Core Example Design Generated Files
+*_ex/
+managed_ip_project/
+
+# Bitstream Files (optional - uncomment if you want to track bitstreams)
+# *.bit
+# *.bin
+# *.mcs
+
+# Reports (optional - uncomment if you want to track reports)
+# *.rpt
+# *.dcp
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.code-workspace
